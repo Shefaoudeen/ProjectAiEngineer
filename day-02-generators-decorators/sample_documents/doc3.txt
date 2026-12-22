@@ -1,0 +1,3 @@
+Retrieval augmented generation is an important concept.
+RAG combines information retrieval with language models.
+Vector databases store numerical representations of text.
